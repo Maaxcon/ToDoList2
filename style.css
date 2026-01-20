@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+ 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.input_todo {
+  padding: 12px 15px;
+  width: 300px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.input_todo:focus {
+  outline: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+}
+
+.but_todo_add {
+  padding: 12px 15px;
+  background-color: #4a6fa5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.but_todo_add:hover {
+  background-color: #3a5c8d;
+  transform: translateY(-2px);
+}
+
+.but_todo_add:active {
+  transform: translateY(0);
+}
+
+div {
+  margin-top: 30px;
+  width: 80%;
+  max-width: 600px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+  list-style-type: none;
+  width: 100%;
+}
+
+ul div {
+  margin: 12px 0;
+  padding: 12px 15px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+ul div:hover {
+  background-color: #f0f0f0;
+  transform: translateX(5px);
+}
+
+ul li {
+  flex-grow: 1;
+  font-size: 18px !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+ul input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #4a6fa5;
+}
+
+ul img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  opacity: 0.7;
+}
+
+ul img:hover {
+  transform: scale(1.2);
+  opacity: 1;
+}
+
+/* Animation for new tasks */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(-10px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+ul div {
+  animation: fadeIn 0.5s ease;
+}
+
+/* Styles for completed tasks */
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .input_todo {
+      width: 60%;
+  }
+  
+  div {
+      width: 95%;
+  }
+}
+
+/* Custom placeholder color */
+::placeholder {
+  color: #999;
+  opacity: 0.7;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a6fa5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a5c8d;
+}
+
+.motivation{
+  font-size: 17px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  width: 300px;
+  height: max-content;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #e0ecca;
+  padding: 10px;
+  border: 2px solid rgb(213, 146, 146);
+  transition: all 0.2s;
+  margin-left: 24%;
+}
+
+
+.Sun_moon{
+  width: 42px;
+  height: 42px;
+  margin-bottom: 20px;
+  position: absolute;
+  left: 50px;
+  top: 20px;
+  cursor: pointer;
+}
+
+.done_todo{
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #b9fdbf;
+  position: absolute;
+  left: 150px;
+  top: 20px;
+  cursor: pointer;
+}
+
+.lyst_done{
+  position: absolute;
+  z-index: 1;
+  top: 220px;
+  background-color: #f9f9f9;
+  text-align: center;
+  display: none;
+  width: 900px;
+}
+
+.krest{
+  width: 16px;
+  cursor: pointer;
+  margin-left: 550px;
+  height: 16px;
+}
+
+.q{
+  text-align: center;
+}
+
+.div_in_ul{
+  margin-left: 55px;
+}
+
+li{
+  list-style: none;
+  color: green;
+  font-size: 25px;
+}
+
